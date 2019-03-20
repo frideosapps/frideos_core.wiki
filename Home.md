@@ -3,10 +3,10 @@ A library for streams, BLoC pattern, tunnel pattern, timing and animations. Core
 
 #### Classes for streams and BLoC pattern
 
-- StreamedValue
+- [[StreamedValue]]
 - StreamedTransformed
-- StreamedList
-- StreamedMap
+- [[StreamedList]]
+- [[StreamedMap]]
 - MemoryValue
 - HistoryObject
 
