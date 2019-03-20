@@ -1,7 +1,7 @@
 ### Intro
 A library for streams, BLoC pattern, tunnel pattern, timing and animations. Core of the [frideos](https://pub.dartlang.org/packages/frideos) and [frideos_light](https://pub.dartlang.org/packages/frideos_light) packages. 
 
-#### [Classes for streams and BLoC pattern](#streams-and-bloc-pattern):
+#### Classes for streams and BLoC pattern
 
 - StreamedValue
 - StreamedTransformed
@@ -9,7 +9,8 @@ A library for streams, BLoC pattern, tunnel pattern, timing and animations. Core
 - StreamedMap
 - MemoryValue
 - HistoryObject
-- StreamedSender
+
+- [[Streams and BLoC pattern]] example
 
 #### [Classes for tunnel pattern](#tunnel-pattern)
 - StreamedSender
