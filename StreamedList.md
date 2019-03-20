@@ -1,3 +1,5 @@
+#### Intro
+
 This class has been created to work with lists. It works like [[StreamedValue]]. To modify the list (e.g. adding items) and update the stream automatically, use these methods:
 
 - `AddAll`
