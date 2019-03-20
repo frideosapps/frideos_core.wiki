@@ -1,6 +1,4 @@
-Utility classes to work with streams and BLoC pattern.
-
-This example (you can find it in the example folder of the repository of the [frideos](https://pub.dartlang.org/packages/frideos) package) shows how to use some classes of this library, and a comparison code without it. It is just a page with two textfields to add a key/value pair to a map. The map is then used to drive a `ListView.builder` showing all the pairs.
+This example (you can find it in the example folder of the repository of the [frideos](https://pub.dartlang.org/packages/frideos) and [frideos_light](https://pub.dartlang.org/packages/frideos_light) packages) shows how to use some classes of this library, and a comparison code without it. It is just a page with two textfields to add a key/value pair to a map. The map is then used to drive a `ListView.builder` showing all the pairs.
 
 #### Common code
 
@@ -89,7 +87,7 @@ class StreamedMapBloc extends BlocBase with Validators {
     streamedText.setTransformer(validateText);
     streamedKey.setTransformer(validateKey);
 
-    // Activate the debug console messages on disposing
+    // Activate the debug console messages on disposing (OPTIONAL)
     streamedMap.debugMode();
     streamedText.debugMode();
     streamedKey.debugMode();
